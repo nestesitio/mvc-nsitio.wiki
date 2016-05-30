@@ -21,4 +21,5 @@ Convenient short-cuts for common PHP control structures, such as conditional sta
 `{else:}`  
 `<p>Else</p>`  
 `{endif;}`  
+NOTE: Don't nest if statements.
 
