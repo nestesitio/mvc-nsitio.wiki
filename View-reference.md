@@ -10,4 +10,15 @@ When defining a child page, you may use the @extends directive to specify which 
         `<frontend template="layout/freelancer/main.htm" />`
     `</themes>`
 `</root>`  
-`{@extends 'layout/freelancer/main.htm'}` if you decide to not define it in config.xml, you have to declare the path to main template file.
+`{@extends 'layout/freelancer/main.htm'}` if you decide to not define it in config.xml, you have to declare the path to main template file.  
+## Control Structures
+Convenient short-cuts for common PHP control structures, such as conditional statements and loops. These short-cuts provide a very clean, terse way of working with PHP control structures, while also remaining familiar to their PHP counterparts.  
+### If Statements
+`{if ($a == 5):}`
+`<p>false</p>`
+`{elseif ($a == 3):}`
+`<p class="istruee">True</p>`
+`{else:}`
+`<p>Else</p>`
+`{endif;}`
+
