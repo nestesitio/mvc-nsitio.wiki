@@ -11,6 +11,9 @@ When defining a child page, you may use the @extends directive to specify which 
     `</themes>`
 `</root>`  
 `{@extends 'layout/freelancer/main.htm'}` if you decide to not define it in config.xml, you have to declare the path to main template file.  
+## Include  
+@include directive, allows you to easily include another view from within an existing view. All variables that are available to the parent view will be made available to the included view:
+`{@include 'freelancer/footer'}`  
 ## Control Structures
 Convenient short-cuts for common PHP control structures, such as conditional statements and loops. These short-cuts provide a very clean, terse way of working with PHP control structures, while also remaining familiar to their PHP counterparts.  
 ### If Statements
