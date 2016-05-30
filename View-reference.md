@@ -14,11 +14,11 @@ When defining a child page, you may use the @extends directive to specify which 
 ## Control Structures
 Convenient short-cuts for common PHP control structures, such as conditional statements and loops. These short-cuts provide a very clean, terse way of working with PHP control structures, while also remaining familiar to their PHP counterparts.  
 ### If Statements
-`{if ($a == 5):}`
-`<p>false</p>`
-`{elseif ($a == 3):}`
-`<p class="istruee">True</p>`
-`{else:}`
-`<p>Else</p>`
-`{endif;}`
+`{if ($a == 5):}`  
+`<p>false</p>`  
+`{elseif ($a == 3):}`  
+`<p>True</p>`  
+`{else:}`  
+`<p>Else</p>`  
+`{endif;}`  
 
